@@ -78,3 +78,17 @@ Set service dns forwarding system
 
 11. Set hostname 480-fw
 
+# **Creating Xubuntu-WAN**
+
+1. Create new vm
+
+* Name xubuntu-wan
+* Esxi 7.0 virtual machine 
+* Linux
+* Ubuntu linux 64-bit
+
+* Cpu 2
+* Ram 3 GB
+* Hard disk -> Thin provisioned 30 GB
+
+* Cd rom switch to ubuntu iso
