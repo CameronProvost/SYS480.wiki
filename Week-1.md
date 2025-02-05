@@ -73,6 +73,7 @@ Set service dns forwarding allow-from 10.0.17.0/24
 Set service dns forwarding system 
 ```
 10. NAT Rules
+
 ![4801-8](https://github.com/user-attachments/assets/17cff5d3-d1a0-43d0-b0aa-9cc3f137ca01)
 
 11. Set hostname 480-fw
