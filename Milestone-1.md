@@ -152,3 +152,15 @@ Shutdown -h now
 * Change cd drive to host device
 * Take snapshot of ubuntu and name base
 * Edit settings switch network adapter to 480-WAN
+
+
+# Milestone 1 Proof
+
+1. id, ip a, and tracepath to champlain.edu
+
+<img width="971" alt="Screenshot 2025-02-05 at 10 17 25 AM" src="https://github.com/user-attachments/assets/ccdcebcf-7813-4ce3-92e4-3d1dc3b78287" />
+
+
+2. Navigate to champlain.edu via web browser
+
+<img width="971" alt="Screenshot 2025-02-05 at 10 18 30 AM" src="https://github.com/user-attachments/assets/be5e787d-58b3-4219-8b1f-fafb352bed13" />
