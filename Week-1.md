@@ -56,9 +56,10 @@ PASSWORD
 ![4801-7](https://github.com/user-attachments/assets/04cc8726-10f2-4800-81eb-7d1842222d8a)
 
 7. Set Static Route
-```Set static route 
-
-Set protocols static route 0.0.0.0/0 next-hop 192.168.3.250```
+ 
+```
+Set protocols static route 0.0.0.0/0 next-hop 192.168.3.250
+```
 
 8. Set interface descriptions
 Eth0 -> CYBERLAB
@@ -71,3 +72,8 @@ Set service dns forwarding listen-address 10.0.17.2
 Set service dns forwarding allow-from 10.0.17.0/24
 Set service dns forwarding system 
 ```
+10. NAT Rules
+![4801-8](https://github.com/user-attachments/assets/17cff5d3-d1a0-43d0-b0aa-9cc3f137ca01)
+
+11. Set hostname 480-fw
+
