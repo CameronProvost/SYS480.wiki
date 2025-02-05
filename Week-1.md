@@ -1,4 +1,4 @@
-**ESXi Installation**
+# **ESXi Installation**
 1. Navigate to ICMP address 192.168.3.175
 2. Login 
 ADMIN
@@ -21,14 +21,14 @@ PASSWORD
 14. Navigate to Datastore browser -> Create New Directory -> Directory Name ISOs (Folder to contain ISOs for all Virtual Machines)
 15. Enable SSH on Super, Host -> Actions -> Enable SSH
 
-**Networking**
+# **Networking**
 1. Add standard virtual switch
 2. Rename to 480-WAN and remove uplink
 ![4801-2](https://github.com/user-attachments/assets/46780d13-0b43-4148-930e-d39e56f96c16)
 3. Add Port Group 
 4. Name 480-WAN
 
-**Creating VYOS Firewall**
+# **Creating VYOS Firewall**
 
 1. Virtual Machines -> Create/Register VM
 2. Configure Settings for Linux Machine
@@ -41,7 +41,7 @@ PASSWORD
 5. Power on Machine and Login (User:vyos, Password:vyos)
 6. Install Vyos with "install image"
 
-**Configuring Firewall Settings**
+# **Configuring Firewall Settings**
 
 1. Delete the mac address of eth0 and eth1 interfaces 
 ![4801-5](https://github.com/user-attachments/assets/2375b2e7-892e-4924-8338-1df9898a3fe7)
