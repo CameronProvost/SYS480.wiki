@@ -153,7 +153,20 @@ Shutdown -h now
 * Take snapshot of ubuntu and name base
 * Edit settings switch network adapter to 480-WAN
 
+7. Creating a sudo user
 
+```
+sudo adduser cameron
+sudo usermod -aG sudo cameron
+
+```
+
+8. Setting Hostname
+
+```
+sudo hostnamectl set-hostname xubuntu-WAN
+
+```
 # Milestone 1 Proof
 
 1. id, ip a, and tracepath to champlain.edu
