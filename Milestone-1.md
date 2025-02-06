@@ -177,3 +177,7 @@ sudo hostnamectl set-hostname xubuntu-WAN
 2. Navigate to champlain.edu via web browser
 
 <img width="971" alt="Screenshot 2025-02-05 at 10 18 30 AM" src="https://github.com/user-attachments/assets/be5e787d-58b3-4219-8b1f-fafb352bed13" />
+
+# Demo Video
+
+https://youtu.be/MuY_TnZsk9k
