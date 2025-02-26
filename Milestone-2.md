@@ -22,9 +22,13 @@
 
 1. Within the ESXi Host GUI, right-click on DC
 2. Select Guest OS -> Install VMWare Tools
-3. Return to DC1 and run through the Setup Wizard
+3. Return to DC1 and select the D: drive, run setup64.exe
 
 ![milestone 2 vmware tools](https://github.com/user-attachments/assets/4083918d-274c-4eff-80f7-fe1a1829bc7e)
+
+4. Run through the Setup Wizard using typical installation
+
+![m2 vmware tools 2](https://github.com/user-attachments/assets/3ec4a5e4-dc47-4e21-90c2-744fb4476857)
 
 # **Windows Sysprep**
 
