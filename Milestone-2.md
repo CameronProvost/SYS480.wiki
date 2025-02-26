@@ -32,4 +32,18 @@
 
 # **Windows Sysprep**
 
+1. Download the script from this link https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 using wget
+
+![m2 winprepscipt download](https://github.com/user-attachments/assets/dfc8556f-dbe1-4653-a9ac-bc09ead5f704)
+
+2. Run each command in powershell until you reach C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+3. When you reach this command reboot and run this final command
+4. If a pop-up saying "syspreptool is already running", reboot and run the command again
+5. Once the command is run and you can no longer enter audit mode the machine is prepped
+6. Return to the ESXi host and remove the CD ISO from the VM
+7. Snapshot the machine and name it "Base"
+
+![m2 windowsvm base](https://github.com/user-attachments/assets/b22cec6f-3e19-4427-9f0a-15b76bf9b426)
+
+
 
