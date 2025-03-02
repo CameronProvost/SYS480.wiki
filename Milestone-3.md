@@ -12,3 +12,6 @@
 
 ![milestone 3 2](https://github.com/user-attachments/assets/71199cc5-aa82-45f6-b9c1-5226cc7e8ed9)
 
+3. Go on to xubuntu-WAN and right click on the cd drive and mount the iso
+
+![milestone 3 3](https://github.com/user-attachments/assets/12b534ef-1df6-4df4-8501-5a3522a05361)
