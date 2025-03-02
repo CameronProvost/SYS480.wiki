@@ -123,3 +123,7 @@ Restart-Service dhcpserver
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
+
+# Demo Video
+
+https://www.youtube.com/watch?v=nXk6ur47miI
