@@ -59,3 +59,10 @@
 - Change the network settings to the following 
 
 ![m2 network settings](https://github.com/user-attachments/assets/215ce86d-ecf0-49d8-b83c-1a95eca484e6)
+
+
+3. To set up the rest of the settings we will use xubuntu-WAN and ssh into DC1 with the deployer account using 
+
+```
+ssh deployer@10.0.17.4
+```
