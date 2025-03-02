@@ -81,7 +81,7 @@
 
 # Install Stage 2
 
-1. begin stage 2 and click next
+1. Begin stage 2 and click next
 
 ![s2 1](https://github.com/user-attachments/assets/dabba6e3-407e-4fb1-bfb0-44c2fc2a7844)
 
