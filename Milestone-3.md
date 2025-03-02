@@ -7,5 +7,8 @@
 
 # Mounting the VCSA ISO
 
+1. In the ESXi host edit the settings of xubuntu-WAN vm
+2. Change the CD/DVD Media to Datastore ISO file and select the VMware-VCSA iso
+
 ![milestone 3 2](https://github.com/user-attachments/assets/71199cc5-aa82-45f6-b9c1-5226cc7e8ed9)
 
