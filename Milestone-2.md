@@ -74,3 +74,11 @@ ssh deployer@10.0.17.4
 Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
 Install-ADDSForest -DomainName "cameron.local"
 ```
+
+6. Create a Named Domain Admin User
+```
+$password = Read-Host "Please enter a password for the cameron-adm user" -AsSecureString
+New-ADUser -Name "cameron-adm" -SamAccountName "cameron-adm" -UserPrincipalName "cameron-adm@cameron.local" -AccountPassword $password -PasswordNeverExpires $true -Enabled $true
+Add-ADGroupMember -Identity "Domain Admins" -Members "cameron-adm"
+Add-ADGroupMember -Identity "Enterprise Admins" -Members "cameron-adm"
+```
