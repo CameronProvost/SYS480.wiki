@@ -15,3 +15,9 @@
 3. Go on to xubuntu-WAN and right click on the cd drive and mount the iso
 
 ![milestone 3 3](https://github.com/user-attachments/assets/12b534ef-1df6-4df4-8501-5a3522a05361)
+
+# Install Stage 1
+
+1. 
+![m3 installer 1](https://github.com/user-attachments/assets/6b0ebb2f-83c1-4c52-a858-8e26725c57f6)
+
