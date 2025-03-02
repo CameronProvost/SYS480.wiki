@@ -110,8 +110,16 @@
 
 1. Navigate to to the vsphere client in a browser using vcenter.cameron.local
 
+![db1](https://github.com/user-attachments/assets/e968ad6c-d645-49aa-b52e-fc18da7f010b)
+
+
 2. Login using the administrator credentials of administrator@vsphere.local
 
+![db2](https://github.com/user-attachments/assets/211ac09b-0527-4350-95f5-3d16c27615f5)
+
+
 3. Now right click on vcenter.cameron.local and select new datacenter to create a new datacenter
+
+
 
 4. We will name the new datacenter 480-cameron
