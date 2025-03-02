@@ -7,5 +7,5 @@
 
 # Mounting the VCSA ISO
 
-![m3 installer 1](https://github.com/user-attachments/assets/c4d46d24-f35d-450b-bfe2-e8b3a36d82ee)
+![milestone 3 2](https://github.com/user-attachments/assets/71199cc5-aa82-45f6-b9c1-5226cc7e8ed9)
 
