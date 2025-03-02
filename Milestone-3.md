@@ -76,6 +76,7 @@
 
 14. Once stage one is complete move on to stage 2
 
+![m3 installer 14](https://github.com/user-attachments/assets/3055e548-a9cb-4130-87e7-9c3004028ded)
 
 
 # Install Stage 2
