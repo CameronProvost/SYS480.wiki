@@ -18,6 +18,7 @@
 
 # Install Stage 1
 
-1. 
+1. Navigate to /media/cameron/VMWare and select 
+
 ![m3 installer 1](https://github.com/user-attachments/assets/6b0ebb2f-83c1-4c52-a858-8e26725c57f6)
 
