@@ -74,3 +74,8 @@
 
 ![m3 installer 13](https://github.com/user-attachments/assets/f00b7ef1-ed34-4ad6-b416-a81b82add179)
 
+14. Once stage one is complete move on to stage 2
+
+
+
+# Install Stage 2
