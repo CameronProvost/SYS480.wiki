@@ -89,3 +89,11 @@ Add-ADGroupMember -Identity "Enterprise Admins" -Members "cameron-adm"
 Install-WindowsFeature DNS -IncludeManagementTools
 Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile "17.0.10.in-addr.arpa.dns"
 ```
+
+8. A and PTR Records
+```
+Add-DnsServerResourceRecordA -CreatePtr -Name "vcenter" -ZoneName "cameron.local" -AllowUpdateAny -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -CreatePtr -Name "480-fw" -ZoneName "cameron.local" -AllowUpdateAny -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "cameron.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.cameron.local."
+```
