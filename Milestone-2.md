@@ -117,3 +117,9 @@ Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain "cameron.local" -DnsSe
 Add-DhcpServerInDC -DnsName "dc1.cameron.local" -IPAddress 10.0.17.4
 Restart-Service dhcpserver
 ```
+
+12. Enable Remote Desktop
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
