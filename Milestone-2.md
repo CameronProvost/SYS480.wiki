@@ -82,3 +82,10 @@ New-ADUser -Name "cameron-adm" -SamAccountName "cameron-adm" -UserPrincipalName 
 Add-ADGroupMember -Identity "Domain Admins" -Members "cameron-adm"
 Add-ADGroupMember -Identity "Enterprise Admins" -Members "cameron-adm"
 ```
+
+7. Install DNS role
+
+```
+Install-WindowsFeature DNS -IncludeManagementTools
+Add-DnsServerPrimaryZone -NetworkID 10.0.17.0/24 -ZoneFile "17.0.10.in-addr.arpa.dns"
+```
