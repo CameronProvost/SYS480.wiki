@@ -103,6 +103,9 @@
 
 6. Once the install is done we can move to the Datacenter creation
 
+![s26](https://github.com/user-attachments/assets/2571da12-f625-41f1-9052-d1673ea274d5)
+
+
 # Datacenter Creation 
 
 1. Navigate to to the vsphere client in a browser using vcenter.cameron.local
