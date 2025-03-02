@@ -81,22 +81,22 @@
 
 # Install Stage 2
 
-1. 
+1. begin stage 2 and click next
 
 ![s2 1](https://github.com/user-attachments/assets/dabba6e3-407e-4fb1-bfb0-44c2fc2a7844)
 
-2.
+2. Switch to Synchronize time with the NTP servers and add pool.ntp.org
 
 ![s2 2](https://github.com/user-attachments/assets/7ed1b979-1554-4299-9d3c-46fbb93caefe)
 
-3.
+3. Keep the default Sign-On domain name of vsphere.local and create a password
 
 ![s2 3](https://github.com/user-attachments/assets/4aeac940-d6f0-4bd2-9722-f8e0d37bb2b5)
 
-4.
+4. Click next
 
 ![s2 4](https://github.com/user-attachments/assets/8fd4b3c1-e889-4c2f-a98f-32abd6dd3ea2)
 
-5.
+5. Verify that all settings are correct and click finish to start stage 2 of the install
 
 ![s2 5](https://github.com/user-attachments/assets/9cbedae0-2b41-4e0e-9731-7811acecf285)
