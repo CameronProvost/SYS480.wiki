@@ -66,3 +66,11 @@
 ```
 ssh deployer@10.0.17.4
 ```
+
+4. I will use this reference to set up the following https://malwaremily.medium.com/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7
+
+5. Install Active Directory Domain Services (AD DS)
+```
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+Install-ADDSForest -DomainName "cameron.local"
+```
