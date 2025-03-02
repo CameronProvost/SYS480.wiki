@@ -97,3 +97,23 @@ Add-DnsServerResourceRecordA -CreatePtr -Name "480-fw" -ZoneName "cameron.local"
 Add-DnsServerResourceRecordA -CreatePtr -Name "xubuntu-wan" -ZoneName "cameron.local" -AllowUpdateAny -IPv4Address "10.0.17.100"
 Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.cameron.local."
 ```
+
+9.  Install DHCP Server Role
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+```
+
+10. DHCP Scope
+```
+Add-DHCPServerv4Scope -Name "cameron-scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DHCPServerv4Scope -ScopeID 10.0.17.0 -Name "cameron-scope" -State Active -LeaseDuration 1.00:00:00
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain "cameron.local" -DnsServer 10.0.17.4 -Router 10.0.17.2
+```
+
+11.  Authorize DHCP 
+```
+Add-DhcpServerInDC -DnsName "dc1.cameron.local" -IPAddress 10.0.17.4
+Restart-Service dhcpserver
+```
