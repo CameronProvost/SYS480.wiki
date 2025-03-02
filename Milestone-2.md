@@ -46,4 +46,16 @@
 ![m2 windowsvm base](https://github.com/user-attachments/assets/b22cec6f-3e19-4427-9f0a-15b76bf9b426)
 
 
+# **AD DS, DNS, and DHCP**
 
+1. In the ESXi change the network segment to 480-WAN
+2. Create an admin passowrd
+
+![m2 admin password](https://github.com/user-attachments/assets/48bc2fa6-a01c-47e5-a5f1-6695a7d151bf)
+
+
+2. Using sconfig change the following
+- Hostname to DC1
+- Change the network settings to the following 
+
+![m2 network settings](https://github.com/user-attachments/assets/215ce86d-ecf0-49d8-b83c-1a95eca484e6)
