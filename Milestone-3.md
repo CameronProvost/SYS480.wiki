@@ -100,3 +100,15 @@
 5. Verify that all settings are correct and click finish to start stage 2 of the install
 
 ![s2 5](https://github.com/user-attachments/assets/9cbedae0-2b41-4e0e-9731-7811acecf285)
+
+6. Once the install is done we can move to the Datacenter creation
+
+# Datacenter Creation 
+
+1. Navigate to to the vsphere client in a browser using vcenter.cameron.local
+
+2. Login using the administrator credentials of administrator@vsphere.local
+
+3. Now right click on vcenter.cameron.local and select new datacenter to create a new datacenter
+
+4. We will name the new datacenter 480-cameron
