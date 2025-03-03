@@ -116,10 +116,39 @@
 2. Login using the administrator credentials of administrator@vsphere.local
 
 ![db2](https://github.com/user-attachments/assets/211ac09b-0527-4350-95f5-3d16c27615f5)
-
+![db3](https://github.com/user-attachments/assets/622ec49f-b66b-48f4-8f37-887b1b3e5473)
 
 3. Now right click on vcenter.cameron.local and select new datacenter to create a new datacenter
 
-
-
 4. We will name the new datacenter 480-cameron
+
+![db4](https://github.com/user-attachments/assets/3ecc4209-a186-41d1-bb92-025468759aff)
+
+5. Right click the new datacenter and click add host
+
+![db5](https://github.com/user-attachments/assets/0383d894-c38c-4dd6-b647-d8ea824c92f2)
+
+![db6](https://github.com/user-attachments/assets/2c002aaf-ba30-4575-813d-2a38218c6778)
+
+
+![db7](https://github.com/user-attachments/assets/bad40e6a-0e4b-4e44-ba8a-73488dcb64d7)
+
+
+![db8](https://github.com/user-attachments/assets/a481359c-6275-49a4-a40f-0c161937803b)
+
+
+![db9](https://github.com/user-attachments/assets/f9e42e04-0d31-427c-ae92-6a547e111b23)
+
+
+![db10](https://github.com/user-attachments/assets/af0162fe-0464-4f52-8388-e25ff8bc26e5)
+
+
+![db11](https://github.com/user-attachments/assets/dc800bd2-7ef7-4372-9eb2-b8ffbdfdb2f1)
+
+
+![db12](https://github.com/user-attachments/assets/aed780d7-f880-44f2-a0e1-300dfa89fe85)
+
+
+![db13](https://github.com/user-attachments/assets/4edbba53-b1ad-4c65-a17b-6710df2b4da0)
+
+
