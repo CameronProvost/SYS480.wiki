@@ -125,29 +125,39 @@
 ![db4](https://github.com/user-attachments/assets/3ecc4209-a186-41d1-bb92-025468759aff)
 
 5. Right click the new datacenter and click add host
+6. Add the ESXi host address and click next
 
 ![db5](https://github.com/user-attachments/assets/0383d894-c38c-4dd6-b647-d8ea824c92f2)
 
+7. Enter the credentials for ESXi
+
 ![db6](https://github.com/user-attachments/assets/2c002aaf-ba30-4575-813d-2a38218c6778)
 
+8. Accept the Certificate
 
 ![db7](https://github.com/user-attachments/assets/bad40e6a-0e4b-4e44-ba8a-73488dcb64d7)
 
+9. Verify the host summary and click next
 
 ![db8](https://github.com/user-attachments/assets/a481359c-6275-49a4-a40f-0c161937803b)
 
+10. Skip the license for now this will be added in millstone 3.5
 
 ![db9](https://github.com/user-attachments/assets/f9e42e04-0d31-427c-ae92-6a547e111b23)
 
+11. Keep the defaults and click next 
 
 ![db10](https://github.com/user-attachments/assets/af0162fe-0464-4f52-8388-e25ff8bc26e5)
 
+12. Select 480-cameron and click next 
 
 ![db11](https://github.com/user-attachments/assets/dc800bd2-7ef7-4372-9eb2-b8ffbdfdb2f1)
 
+13. Click finish to add the host
 
 ![db12](https://github.com/user-attachments/assets/aed780d7-f880-44f2-a0e1-300dfa89fe85)
 
+14. The ESXi host has now been added and all of our VMs are available 
 
 ![db13](https://github.com/user-attachments/assets/4edbba53-b1ad-4c65-a17b-6710df2b4da0)
 
