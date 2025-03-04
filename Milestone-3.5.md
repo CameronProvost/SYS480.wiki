@@ -16,6 +16,11 @@
 
 ![3 5 4](https://github.com/user-attachments/assets/d6cca6c8-4b39-48be-8a92-d3423b414157)
 
+5. Let the update run and finish
+
+<img width="1014" alt="Screenshot 2025-03-03 at 7 24 55 PM" src="https://github.com/user-attachments/assets/44a9e2ee-f3c0-45e9-a09b-0a982872da6f" />
+
+
 5. Click finish and let the update install
 
 ![3 5 5](https://github.com/user-attachments/assets/b8554513-04cd-4a57-a0a7-102c122f8d8d)
