@@ -61,3 +61,17 @@
 
 <img width="1262" alt="Screenshot 2025-03-04 at 11 58 14 AM" src="https://github.com/user-attachments/assets/c79c7684-8fb6-4bd8-a226-cd5551a87e7b" />
 
+# Deliverable 1.  
+
+**Provide Screenshots that show:**
+
+Your current vCenter summary page including version (your’s should show an 8.X version that proves you completed an update)
+
+<img width="1262" alt="Screenshot 2025-03-04 at 12 02 05 PM" src="https://github.com/user-attachments/assets/984b4bfc-6e01-470e-8786-b40814544ac7" />
+
+
+Summary page that shows active licensing
+
+<img width="1262" alt="Screenshot 2025-03-04 at 12 03 01 PM" src="https://github.com/user-attachments/assets/70e13b3e-48ef-4ba0-a1f5-827e75c66a6e" />
+<img width="1262" alt="Screenshot 2025-03-04 at 12 03 23 PM" src="https://github.com/user-attachments/assets/e691d3f4-8982-49a0-b3ea-80c3981728fe" />
+<img width="1262" alt="Screenshot 2025-03-04 at 12 03 50 PM" src="https://github.com/user-attachments/assets/e44ec28f-57f4-40a3-a568-003d2f49bc84" />
