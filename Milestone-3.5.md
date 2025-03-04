@@ -27,4 +27,11 @@
 
 # License vCenter and superX
 
-1. 
+1. Login to vcenter.cameron.local using the administrator account
+2. Click the drop down menu in the top left and scroll down to Administration
+
+<img width="1262" alt="Screenshot 2025-03-03 at 8 02 28 PM" src="https://github.com/user-attachments/assets/0a4d8762-601d-48c5-b133-b6d25c58dbee" />
+
+3. Once in Administration click on Licenses
+
+<img width="1262" alt="Screenshot 2025-03-03 at 8 04 03 PM" src="https://github.com/user-attachments/assets/0c959150-4f77-4d16-a639-b48cab8604ae" />
