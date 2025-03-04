@@ -35,3 +35,16 @@
 3. Once in Administration click on Licenses
 
 <img width="1262" alt="Screenshot 2025-03-03 at 8 04 03 PM" src="https://github.com/user-attachments/assets/0c959150-4f77-4d16-a639-b48cab8604ae" />
+
+4. Click add and add the following licenses
+- vSphere 
+- 6N0AJ-NE00P-K8DN9-0J820-90A2H
+- vCenter
+- 1N42J-ZCHDN-681NE-09CKP-A422H
+
+4. Click on Assets
+5. Select vcenter.cameron.local and click assign lisence
+
+<img width="1262" alt="Screenshot 2025-03-04 at 11 51 25 AM" src="https://github.com/user-attachments/assets/29cbc0b4-2fbc-469b-817d-52ead29599ea" />
+
+6. Click on the vSphere license
