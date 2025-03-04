@@ -25,4 +25,6 @@
 
 ![3 5 5](https://github.com/user-attachments/assets/b8554513-04cd-4a57-a0a7-102c122f8d8d)
 
-# 480-SYS Datacenter
+# License vCenter and superX
+
+1. 
