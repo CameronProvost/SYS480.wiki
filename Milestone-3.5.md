@@ -47,6 +47,17 @@
 
 <img width="1262" alt="Screenshot 2025-03-04 at 11 51 25 AM" src="https://github.com/user-attachments/assets/29cbc0b4-2fbc-469b-817d-52ead29599ea" />
 
-6. Click on the vCenter license
+6. Click on the vCenter license and click ok
 
-7. 
+<img width="1262" alt="Screenshot 2025-03-04 at 11 56 20 AM" src="https://github.com/user-attachments/assets/8877685f-04b5-417c-ad65-d78cad1ada97" />
+
+
+7. Then on the assets tab click on hosts and select the data center
+
+<img width="1262" alt="Screenshot 2025-03-04 at 11 56 51 AM" src="https://github.com/user-attachments/assets/edc94271-ae93-4f89-8f77-48a63e9b162d" />
+
+
+8. Click assign license and add the vSphere license and click ok
+
+<img width="1262" alt="Screenshot 2025-03-04 at 11 58 14 AM" src="https://github.com/user-attachments/assets/c79c7684-8fb6-4bd8-a226-cd5551a87e7b" />
+
