@@ -47,4 +47,6 @@
 
 <img width="1262" alt="Screenshot 2025-03-04 at 11 51 25 AM" src="https://github.com/user-attachments/assets/29cbc0b4-2fbc-469b-817d-52ead29599ea" />
 
-6. Click on the vSphere license
+6. Click on the vCenter license
+
+7. 
