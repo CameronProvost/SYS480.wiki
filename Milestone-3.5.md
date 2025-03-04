@@ -76,7 +76,7 @@ Summary page that shows active licensing
 <img width="1262" alt="Screenshot 2025-03-04 at 12 03 23 PM" src="https://github.com/user-attachments/assets/e691d3f4-8982-49a0-b3ea-80c3981728fe" />
 <img width="1262" alt="Screenshot 2025-03-04 at 12 03 50 PM" src="https://github.com/user-attachments/assets/e44ec28f-57f4-40a3-a568-003d2f49bc84" />
 
-#SSO Integration
+# SSO Integration
 
 1. SSH into DC! and make sure its synced to the sam NTP server as vCenter using the following commands 
 
@@ -88,3 +88,9 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 ```
 
 <img width="572" alt="Screenshot 2025-03-04 at 12 13 22 PM" src="https://github.com/user-attachments/assets/0cee69f8-7451-442c-a652-854b886fb442" />
+
+2. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
+
+3. Go to Active Directory Domain and click Join AD
+
+<img width="1099" alt="Screenshot 2025-03-04 at 12 18 18 PM" src="https://github.com/user-attachments/assets/8b3050d4-ea3a-4e30-8ec1-b33747ae4d68" />
