@@ -184,4 +184,4 @@ $linkedvm | Remove-VM
 
 ![4 18](https://github.com/user-attachments/assets/7bc0fe3b-77cd-4edc-8d86-20b6427967c0)
 
-4. 
+4. Power on the new VM and select Install Ubuntu
