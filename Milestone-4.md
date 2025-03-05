@@ -141,3 +141,7 @@ $linkedvm | Remove-VM
 ```
 
 ![4 13](https://github.com/user-attachments/assets/00c80185-856c-4e76-9682-ddf361bd42fa)
+
+# cloner.ps1
+
+1. Now using all these steps I have created a script called [cloner.ps1](https://github.com/CameronProvost/SYS480/blob/main/cloner.ps1) that will automate this process to create base VMs from my current VMs.
