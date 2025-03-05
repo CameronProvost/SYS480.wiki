@@ -115,3 +115,12 @@ Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType Enterp
 
 ![3 553](https://github.com/user-attachments/assets/429d0d10-de10-4ff4-a838-0346b829681a)
 
+7. Now we need to ad a new OU and User
+8. Go to DC1 and Server Manager
+9. Go to Active Directory Users and Computers and create a new OU in cameron.local called 480
+10 Then add a sub OU called Accounts
+11. Add another sub OU called Service Accounts
+12. In ServiceAccounts create a new user called vcenterldap
+
+![vcenterldap](https://github.com/user-attachments/assets/d1fad0f9-bfcd-426b-87b2-5fec05afe2bf)
+
