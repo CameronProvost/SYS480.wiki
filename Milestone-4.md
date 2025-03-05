@@ -214,3 +214,4 @@ $linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN
 
 ![4 21](https://github.com/user-attachments/assets/c8724fc3-d92c-40bf-95b2-d47e90716cf6)
 
+8. For now I am running these command for 
