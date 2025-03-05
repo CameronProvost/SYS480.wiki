@@ -96,6 +96,7 @@ Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
 Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
 ```
 
+![3 5555](https://github.com/user-attachments/assets/893577d7-dda4-4e99-a401-1bac51a7e0a1)
 
 
 3. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
