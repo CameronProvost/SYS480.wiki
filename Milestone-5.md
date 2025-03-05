@@ -8,3 +8,8 @@
 
 4. On xubuntu-WAN in my github repo I am going to make some new directories
 5. From ```/Documents/Github/SYS480``` I made a directory ```modules``` and another directory within ```modules``` called ```480-utils```
+6. Now in Powershell using ```pwsh``` enter the following
+
+```
+New-ModuleManifest -Path .\480-utils.psd1 -Author 'CameronProvost' -CompanyName 'SYS480' -RootModule '480-utils.psm1' -Description 'vsphere automation module for SYS-480'
+```
