@@ -13,3 +13,6 @@
 ```
 New-ModuleManifest -Path .\480-utils.psd1 -Author 'CameronProvost' -CompanyName 'SYS480' -RootModule '480-utils.psm1' -Description 'vsphere automation module for SYS-480'
 ```
+
+7. Then create the file 480-utils.psm1 file
+
