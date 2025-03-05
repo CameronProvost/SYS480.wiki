@@ -214,4 +214,8 @@ $linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN
 
 ![4 21](https://github.com/user-attachments/assets/c8724fc3-d92c-40bf-95b2-d47e90716cf6)
 
-8. For now I am running these command for 
+8. I modified my cloner.ps1 script to make linked clones from the base VMs and assign a network to these new VMs
+
+[linkedcloner.ps1](https://github.com/CameronProvost/SYS480/blob/main/linkedcloner.ps1)
+
+# Demo
