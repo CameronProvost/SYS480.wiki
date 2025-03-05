@@ -115,4 +115,4 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 
 8. Go to groups and click add and search for DCAdmins and add them to the members 
 
-![dcadmins](https://github.com/user-attachments/assets/c759ab24-0c89-4f11-bd81-fbe5ecf38877)
+![admins](https://github.com/user-attachments/assets/3917c8fc-0ef3-4e4d-a53c-ef7a588b5307)
