@@ -124,3 +124,4 @@ Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType Enterp
 
 ![vcenterldap](https://github.com/user-attachments/assets/d1fad0f9-bfcd-426b-87b2-5fec05afe2bf)
 
+13. Now we need to grab DC1's SSL certificate
