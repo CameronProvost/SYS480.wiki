@@ -23,7 +23,7 @@ New-ModuleManifest -Path .\480-utils.psd1 -Author 'CameronProvost' -CompanyName 
 
 ![54](https://github.com/user-attachments/assets/aa2d4448-ebc0-4ff9-ac0a-12c16f273704)
 
-10. Save with ```cntl``` + ```s``` and exit and restart vscode
+10. Save with ```ctrl``` + ```s``` and exit and restart vscode
 11. We can verify that our path to modules has been added to vscode with ```$env:PSModulePath```
 12. Now import the ```480-utils``` module with ```Import-Module '480-utils' -Force``` and run the function ```480Banner```
 
