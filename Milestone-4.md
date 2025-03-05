@@ -88,5 +88,22 @@ $vmhost = Get-VMHost -Name "192.168.3.225
 
 ![4 6](https://github.com/user-attachments/assets/6de534af-d592-4d2a-a06a-ecc10c802d42)
 
+10. Use ```Get-DataStore``` to see what Datastores are available
 
-10. 
+![4 7](https://github.com/user-attachments/assets/5462d228-b7f4-402b-874b-f85fc3f663c3)
+
+11. Set a variable called ```$ds``` to get your Datastore
+
+```
+$ds = Get-DataStore -Name "datastore1-super25"
+```
+
+![4 8](https://github.com/user-attachments/assets/33c6592f-04d9-46ed-b09a-cc3799d7f3c1)
+
+12. Set a variable called ```$linkedClone``` 
+
+```
+$linkedClone = "{0}.linked" -f $vm.name
+```
+
+![4 9](https://github.com/user-attachments/assets/844d280e-efbd-480b-b47e-1f42a44858ad)
