@@ -121,3 +121,23 @@ $linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $s
 ```
 $newvm = New-VM -Name “server.2019.gui.base” -VM $linkedvm -VMHost $vmhost -Datastore $ds
 ```
+
+15. Now we have a server 2019 gui base VM
+
+![4 11](https://github.com/user-attachments/assets/5fd824cd-7345-4acf-ae1f-fb7b190a6817)
+
+15. Now take a base snapshot of this new VM with 
+
+```
+$newvm | New-Snapshot -Name "Base"
+```
+
+![4 12](https://github.com/user-attachments/assets/5dfba1fb-e776-402e-a99d-8a124196f414)
+
+16. Now remove the DC1.linked VM with 
+
+```
+$linkedvm | Remove-VM
+```
+
+![4 13](https://github.com/user-attachments/assets/00c80185-856c-4e76-9682-ddf361bd42fa)
