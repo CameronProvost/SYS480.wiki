@@ -89,14 +89,7 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 
 <img width="572" alt="Screenshot 2025-03-04 at 12 13 22 PM" src="https://github.com/user-attachments/assets/0cee69f8-7451-442c-a652-854b886fb442" />
 
-2. Now ssh from xubuntu-WAN to DC1 and add Active Directory Certificate Services via powershell with the following commands
-
-```
-Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
-Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
-```
-
-![3 5555](https://github.com/user-attachments/assets/893577d7-dda4-4e99-a401-1bac51a7e0a1)
+2.
 
 
 3. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
@@ -115,13 +108,3 @@ Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType Enterp
 
 ![3 553](https://github.com/user-attachments/assets/429d0d10-de10-4ff4-a838-0346b829681a)
 
-7. Now we need to ad a new OU and User
-8. Go to DC1 and Server Manager
-9. Go to Active Directory Users and Computers and create a new OU in cameron.local called 480
-10 Then add a sub OU called Accounts
-11. Add another sub OU called Service Accounts
-12. In ServiceAccounts create a new user called vcenterldap
-
-![vcenterldap](https://github.com/user-attachments/assets/d1fad0f9-bfcd-426b-87b2-5fec05afe2bf)
-
-13. Now we need to grab DC1's SSL certificate
