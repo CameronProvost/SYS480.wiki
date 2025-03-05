@@ -152,4 +152,15 @@ $linkedvm | Remove-VM
 
 # Milestone 4.3 
 
-1.
+1. Go back to the vSphere Client right click on 480-cameron New Folder -> New VM and Template Folder
+
+![4 15](https://github.com/user-attachments/assets/65407aed-1a77-4122-a542-406ec9e827c9)
+
+
+2. Create 2 new folders one called ```PROD``` and one called ```BASEVM```
+
+![4 16](https://github.com/user-attachments/assets/9a766f93-a282-4e1e-8f37-abbe5cbad393)
+
+3. Drag and drop the new base VMs into the ```BASEVM``` folder and the VMs in our current production into the ```PROD``` folder
+
+![4 17](https://github.com/user-attachments/assets/7a4e9db3-4ca4-4c95-9119-7a9dbff82036)
