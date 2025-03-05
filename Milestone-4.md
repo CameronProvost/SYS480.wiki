@@ -69,3 +69,24 @@ Connect-VIServer -Server $vcenter
 5. Use ```Get-VM``` to see the VMs in vcenter
 
 ![4 3](https://github.com/user-attachments/assets/f994b47b-ff85-4772-8cca-9c5c6d5d589f)
+
+6. Set a variable called ```$vm``` to ```Get-VM -Name DC1``` and run ```$vm```
+
+![4 4](https://github.com/user-attachments/assets/c0c17ce1-6945-4d34-b500-094bb8d48863)
+
+7. Set a variable called ```$snapshot``` to ```Get-Snapshot -VM $vm -Name "Base"```. This is the DC1 base snapshot from Milestone 2
+
+8. Use ```Get-VMHost``` to see the Host VM 
+
+![4 5](https://github.com/user-attachments/assets/f48aa9e3-314d-4054-bc05-a91b2eefdb88)
+
+9. Set a variable called ```$vmhost``` to get the Host VM
+
+```
+$vmhost = Get-VMHost -Name "192.168.3.225
+```
+
+![4 6](https://github.com/user-attachments/assets/6de534af-d592-4d2a-a06a-ecc10c802d42)
+
+
+10. 
