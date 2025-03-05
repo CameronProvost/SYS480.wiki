@@ -93,10 +93,9 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 
 ```
 Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools
-Install-AdcsCertificationAuthority -CACommonName "sean-DC1-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
+Install-AdcsCertificationAuthority -CACommonName "cameron-DC1-CA" -CAType EnterpriseRootCa -CryptoProviderName "RSA#Microsoft Software Key Storage Provider" -KeyLength 2048 -credential (get-credential) -HashAlgorithmName SHA512
 ```
 
-![3 55 1](https://github.com/user-attachments/assets/f47c3902-cfba-497a-bdc4-ce705fb3bde8)
 
 
 3. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
@@ -104,3 +103,14 @@ Install-AdcsCertificationAuthority -CACommonName "sean-DC1-CA" -CAType Enterpris
 4. Go to Active Directory Domain and click Join AD
 
 <img width="1099" alt="Screenshot 2025-03-04 at 12 18 18 PM" src="https://github.com/user-attachments/assets/8b3050d4-ea3a-4e30-8ec1-b33747ae4d68" />
+
+5. Click on Active Directory Domain and click Join AD and input the following
+- Domain cameron.local
+- cameron-adm 
+
+![3 552](https://github.com/user-attachments/assets/b7dbc55d-4c46-4bba-967b-fcf8b2e3389d)
+
+6. Now reboot by going to Deployment -> System Configuration -> Reboot Node
+
+![3 553](https://github.com/user-attachments/assets/429d0d10-de10-4ff4-a838-0346b829681a)
+
