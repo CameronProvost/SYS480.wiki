@@ -40,3 +40,28 @@ Get-Module VMware.PowerCLI -ListAvailable
 Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
 Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 ```
+
+
+1. Use the following command to enter powershell on xubuntu-WAN
+
+```
+pwsh
+```
+
+![4 1](https://github.com/user-attachments/assets/22244075-a66b-4a05-b43e-d183df699fcd)
+
+2. First we will create a variable for vcenter called $vcenter 
+
+```
+$vcenter="vcenter.cameron.local
+```
+
+3. Then connect to the server using the variable with 
+
+```
+Connect-VIServer -Server $vcenter
+```
+
+4. Login with the Domain Admin Credentials
+
+![4 2](https://github.com/user-attachments/assets/271f052c-1a6e-4f35-976a-0881127581e9)
