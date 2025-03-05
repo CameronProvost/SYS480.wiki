@@ -108,6 +108,16 @@ $linkedClone = "{0}.linked" -f $vm.name
 
 ![4 9](https://github.com/user-attachments/assets/844d280e-efbd-480b-b47e-1f42a44858ad)
 
-13. Now we are going to create a base image of this new linked clone
+13. Now we are going to create a base image of this new linked clone using the variables we created 
 
+```
+$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+```
+
+![4 10](https://github.com/user-attachments/assets/030946e4-eea9-4e8f-9a38-1dac59a1d846)
+
+14. Set a variable called ```$newvm``` to create a new VM with the Linked Clone
+
+```
+$newvm = New-VM -Name “server.2019.gui.base” -VM $linkedvm -VMHost $vmhost -Datastore $ds
 ```
