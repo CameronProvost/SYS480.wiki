@@ -107,3 +107,7 @@ $linkedClone = "{0}.linked" -f $vm.name
 ```
 
 ![4 9](https://github.com/user-attachments/assets/844d280e-efbd-480b-b47e-1f42a44858ad)
+
+13. Now we are going to create a base image of this new linked clone
+
+```
