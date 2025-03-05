@@ -32,7 +32,7 @@ pwsh
 Write-Host $PSVersionTable
 ```
 
--PowerCLI Libraries
+- PowerCLI Libraries
 
 ```
 Install-Module VMware.PowerCLI -Scope CurrentUser
