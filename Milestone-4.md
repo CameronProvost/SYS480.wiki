@@ -164,3 +164,24 @@ $linkedvm | Remove-VM
 3. Drag and drop the new base VMs into the ```BASEVM``` folder and the VMs in our current production into the ```PROD``` folder
 
 ![4 17](https://github.com/user-attachments/assets/7a4e9db3-4ca4-4c95-9119-7a9dbff82036)
+
+# Ubuntu 22.04.1 Server
+
+1. Now we will create a new VM for Ubuntu 22.04.1 Server which can be downloaded from [here](https://ubuntu.com/download/server) 
+2. Create a VM with the following configurations
+
+- Name ubuntu.22.01.1.base
+- datastore1-super25 
+- ESXi 8.0 or later
+- Guest OS: Linux
+- Guest OS Version: Ubuntu Linux 64-bit
+- Hard Disk Thin Provisioned
+- 25 GB 
+- CD Drive Datastore ISO File
+- VM Network
+
+3. Move the ubuntu VM into the ```BASEVM``` folder
+
+![4 18](https://github.com/user-attachments/assets/7bc0fe3b-77cd-4edc-8d86-20b6427967c0)
+
+4. 
