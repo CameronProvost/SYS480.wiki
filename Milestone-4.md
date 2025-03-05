@@ -184,4 +184,33 @@ $linkedvm | Remove-VM
 
 ![4 18](https://github.com/user-attachments/assets/7bc0fe3b-77cd-4edc-8d86-20b6427967c0)
 
-4. Power on the new VM and select Install Ubuntu
+4. Power on the new VM and follow [this](https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/) installation guide
+![4 19](https://github.com/user-attachments/assets/7b6a1095-0f68-415a-a209-db44c404e8bf)
+
+5. Follow the installation and shutdown the VM then take a snapshot called "Base"
+
+6. Now from xubuntu-WAN ```pwsh``` into vcenter and do the following
+
+```
+$vcenter="vcenter.cameron.local"
+Connect-VIServer -Server $vcenter
+```
+
+Login with adm credentials
+
+```
+$vm=Get-VM -Name ubuntu.22.04.1.base
+$linkedclone="awx"
+$linkedvm = New-VM -LinkedClone -Name $linkedclone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+```
+
+![4 20](https://github.com/user-attachments/assets/d598afdf-b759-44e3-bc03-1a0f29ea66d5)
+
+7. Now we will set the network adapter using powershell
+
+```
+$linkedvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN
+```
+
+![4 21](https://github.com/user-attachments/assets/c8724fc3-d92c-40bf-95b2-d47e90716cf6)
+
