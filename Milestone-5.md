@@ -5,3 +5,6 @@
 3. In vscode click on extensions and search for PowerShell and install the PowerShell Extension
 
 ![5 2](https://github.com/user-attachments/assets/ce08d5fe-6e32-4daf-a19e-a96964336e6b)
+
+4. On xubuntu-WAN in my github repo I am going to make some new directories
+5. From ```/Documents/Github/SYS480``` I made a directory ```modules``` and another directory within ```modules``` called ```480-utils```
