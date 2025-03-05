@@ -89,22 +89,30 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 
 <img width="572" alt="Screenshot 2025-03-04 at 12 13 22 PM" src="https://github.com/user-attachments/assets/0cee69f8-7451-442c-a652-854b886fb442" />
 
-2.
+2. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
 
-
-3. Go back to the vSphere client and navigate to Administration -> Single Sign On -> Configuration
-
-4. Go to Active Directory Domain and click Join AD
+3. Go to Active Directory Domain and click Join AD
 
 <img width="1099" alt="Screenshot 2025-03-04 at 12 18 18 PM" src="https://github.com/user-attachments/assets/8b3050d4-ea3a-4e30-8ec1-b33747ae4d68" />
 
-5. Click on Active Directory Domain and click Join AD and input the following
+4. Click on Active Directory Domain and click Join AD and input the following
 - Domain cameron.local
 - cameron-adm 
 
 ![3 552](https://github.com/user-attachments/assets/b7dbc55d-4c46-4bba-967b-fcf8b2e3389d)
 
-6. Now reboot by going to Deployment -> System Configuration -> Reboot Node
+5. Now reboot by going to Deployment -> System Configuration -> Reboot Node
 
 ![3 553](https://github.com/user-attachments/assets/429d0d10-de10-4ff4-a838-0346b829681a)
 
+6. Now look under identity sources for cameron.local and Set it as Default
+
+![vcendomain](https://github.com/user-attachments/assets/f941aab7-1ff9-4039-bce4-2b743229d65e)
+
+7. Now navigate to configuration -> Users and Groups and change the DOMAIN to cameron.local 
+
+![user and groups](https://github.com/user-attachments/assets/6cf1686b-9dd5-48b2-8655-5c5435622e19)
+
+8. Go to groups and click add and search for DCAdmins and add them to the members 
+
+![dcadmins](https://github.com/user-attachments/assets/c759ab24-0c89-4f11-bd81-fbe5ecf38877)
