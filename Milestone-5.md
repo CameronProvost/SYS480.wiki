@@ -20,3 +20,5 @@ New-ModuleManifest -Path .\480-utils.psd1 -Author 'CameronProvost' -CompanyName 
 
 8. Enter ```code .``` to open vscode in the current directory
 9. Create a profile file to tell vscode where to find our modules 
+
+![54](https://github.com/user-attachments/assets/aa2d4448-ebc0-4ff9-ac0a-12c16f273704)
