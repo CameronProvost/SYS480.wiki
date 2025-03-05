@@ -113,6 +113,10 @@ w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:YES
 
 ![user and groups](https://github.com/user-attachments/assets/6cf1686b-9dd5-48b2-8655-5c5435622e19)
 
-8. Go to groups and click add and search for DCAdmins and add them to the members 
+8. Go to groups and click on Administrators and search for Domain Admins and add them to the members 
 
-![admins](https://github.com/user-attachments/assets/3917c8fc-0ef3-4e4d-a53c-ef7a588b5307)
+![addddd](https://github.com/user-attachments/assets/b8064bf7-48a9-43fd-99df-257b88f3d985)
+
+9. Then log out and log back in as cameron-adm@CAMERON.LOCAL
+
+![3 5 final](https://github.com/user-attachments/assets/d4b35b5b-58e4-4223-ae9a-9e4815d6ee20)
