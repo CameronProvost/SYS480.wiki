@@ -65,3 +65,7 @@ Connect-VIServer -Server $vcenter
 4. Login with the Domain Admin Credentials
 
 ![4 2](https://github.com/user-attachments/assets/271f052c-1a6e-4f35-976a-0881127581e9)
+
+5. Use ```Get-VM``` to see the VMs in vcenter
+
+![4 3](https://github.com/user-attachments/assets/f994b47b-ff85-4772-8cca-9c5c6d5d589f)
