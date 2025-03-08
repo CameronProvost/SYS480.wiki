@@ -34,3 +34,7 @@ New-ModuleManifest -Path .\480-utils.psd1 -Author 'CameronProvost' -CompanyName 
 Here is the code for my [480-utils](https://github.com/CameronProvost/SYS480/blob/main/480-utils.psm1) and my [driver script](https://github.com/CameronProvost/SYS480/blob/main/480driver.ps1).
 
 Here is the [Json](https://github.com/CameronProvost/SYS480/blob/main/480.json) file it pulls from.
+
+Here is a [demo](https://www.youtube.com/watch?v=TljWn_GZbXg) of the script in action and a walkthrough of my code.
+
+I plan on implementing more functions to 480-utils such as powering on and off vms and setting network adaptors. 
