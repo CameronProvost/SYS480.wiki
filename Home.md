@@ -13,3 +13,5 @@ Welcome to the SYS480 wiki!
 [[ Milestone 5 ]]
 
 [[ Milestone 6 ]]
+
+[[ Milestone 7 ]]
