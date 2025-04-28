@@ -14,3 +14,14 @@ Here is the creation of blue1-fw using the ```480-utils``` linked clone function
 This [Demo Video](https://www.youtube.com/watch?v=N936VOsples) show deliverables 1-4 which cover the new ```Get-IP``` and ```New-Network``` functions, the cloning of vyos.base to create blue1-fw, the new Start and Stop VM functions and the new ```Set-Network``` Functions that have been added to ```480-Utils```. 
 
 # 6.3 Ansible Ping
+
+First create 2 new directories
+
+the run the following to download Ansible dependencies 
+
+```sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version```
+
