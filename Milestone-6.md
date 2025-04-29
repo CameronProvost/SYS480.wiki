@@ -1,5 +1,7 @@
 # 6.1 BlueX Networking
 
+This milestone focused on expanding my network with a new "Blue" segment, deploying a new VyOS firewall, and automating its setup using Ansible and PowerCLI tools.
+
 Here is the updated [`480-utils.psm1`](https://github.com/CameronProvost/SYS480/blob/main/480-utils.psm1) with the new `Get-IP` and `New-Network` functions added.
 
 1. I created a new function `Get-IP` that retrieves the first IP address of a specified VM.
@@ -123,8 +125,9 @@ This manual configuration set up blue1-fw for static networking and NAT forwardi
 Next, I exported the live configuration into a template format using:
 
 ```
-cat /config/config.boot >> [config.boot.j2](https://github.com/CameronProvost/SYS480/blob/main/config.boot.j2)
+cat /config/config.boot >> config.boot.j2 
 ```
+[config.boot.j2](https://github.com/CameronProvost/SYS480/blob/main/config.boot.j2)
 
 I then SCP’d the generated config.boot.j2 file from blue1-fw to my xubuntu-wan system for editing:
 
