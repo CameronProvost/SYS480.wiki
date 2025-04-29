@@ -137,15 +137,15 @@ After editing the config.boot.j2 file in VSCode to replace static values with va
 
 After setting the config template, I created the main Ansible Playbook [vyos-config.yaml](https://github.com/CameronProvost/SYS480/blob/main/vyos-config.yaml).
 
-Theplaybook does the following:
+The play book does the following:
 
-Prompts the user to enter a new VyOS password.
+* Prompts the user to enter a new VyOS password.
 
-Creates a password hash using Ansible.
+* Creates a password hash using Ansible.
 
-Pushes the templated config.boot into VyOS.
+* Pushes the templated config.boot into VyOS.
 
-Reboots the router.
+* Reboots the router.
 
 ```
 - name: vyos network config
@@ -191,3 +191,9 @@ This milestone involved multiple moving parts between PowerCLI and Ansible. Prop
 Monitoring blue1-fw’s IP address before and after Ansible runs using my Get-IP function helped verify the automation worked correctly.
 
 This milestone helped me develop practical experience in network automation and template-driven configuration deployment.
+
+# Demo Videos
+
+[6.1 and 6.2](https://www.youtube.com/watch?v=N936VOsples)
+[6.3](https://www.youtube.com/watch?v=GqfEnYW6CeA)
+[6.4](https://www.youtube.com/watch?v=a76za4VQMq4)
