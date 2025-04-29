@@ -186,7 +186,8 @@ After the router rebooted, I confirmed that blue1-fw picked up the static WAN IP
 
 You can see this process in this [Demo](https://www.youtube.com/watch?v=a76za4VQMq4)
 
-Reflection
+# Reflection
+
 This milestone involved multiple moving parts between PowerCLI and Ansible. Proper templating of the VyOS configuration using Jinja2 and automating password setting were key challenges. Installing passlib solved the password hash issue.
 Monitoring blue1-fw’s IP address before and after Ansible runs using my Get-IP function helped verify the automation worked correctly.
 
