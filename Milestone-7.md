@@ -43,7 +43,7 @@ exit
 ```
 **Using an ansible playbook, create the DHCP pool on fw-blue1**
 
-1. For this piece we need to create two new files
+1. For this piece we need to create two new files in the following directories
 
 ```
 SYS480/
@@ -52,3 +52,20 @@ SYS480/
     └── inventories/
         └── fw-blue1-vars.yaml
 ```
+
+The inventroies file ```fw-blue1-vars.yaml``` contains the following:
+
+![yaml](https://github.com/user-attachments/assets/a64bea23-515c-47c2-949b-2b1186cdbfba)
+
+The next file a new Ansible Playbook ```vyos-blue1-config.yaml``` contains the following:
+
+![vyos blue1](https://github.com/user-attachments/assets/d2cad7a5-43f6-4e90-b598-1f5cfd26f645)
+
+2. Once we create the new playbook we can run it using the following:
+
+```
+ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
+```
+
+![dhcp ansible success](https://github.com/user-attachments/assets/56e0a6da-60a2-4f91-a36d-c675020a654b)
+
