@@ -1,0 +1,5 @@
+# Milestone 7 - Deploying & Post Provisioning of BlueX Linux Servers
+
+# 7.1 Create a Rocky 9.1 Base VM
+
+1. Download the Rocky Linux Minimal ISO from https://rockylinux.org/download
