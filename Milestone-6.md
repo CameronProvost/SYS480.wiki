@@ -46,24 +46,21 @@ sudo apt install sshpass python3-paramiko git
 sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
 sudo apt install ansible
-ansible --version
+ansible --version```
 
-After installation, I disabled host key checking for easier Ansible connections by running:
 
-bash
-Copy
-cat >> ~/.ansible.cfg << EOF
+```cat >> ~/.ansible.cfg << EOF
 [defaults]
 host_key_checking = false
-EOF
+EOF```
+
 Inside the inventories directory, I created a new file [fw-blue1-vars.txt](https://github.com/CameronProvost/SYS480/blob/main/fw-blue1-vars.txt).
 
-Here’s an example of the contents of the file:
 
-ini
-Copy
+```
 [vyos]
 blue1-fw ansible_host=10.0.17.101 ansible_user=vyos ansible_password=vyos hostname=fw-blue1 mac=00:50:56:aa:bb:cc wan_ip=10.0.17.200 lan_ip=10.0.5.2 lan=10.0.5.2/24 nameserver=10.0.17.4 gateway=10.0.17.2
 
 [vyos:vars]
 ansible_python_interpreter=/usr/bin/python3
+```
