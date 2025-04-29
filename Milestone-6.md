@@ -41,18 +41,18 @@ First, I made two new directories inside my Github repo:
 
 Then, I ran the following commands to install Ansible dependencies:
 
-```bash
+```
 sudo apt install sshpass python3-paramiko git
 sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
 sudo apt install ansible
-ansible --version```
+ansible --version ```
 
 
-```cat >> ~/.ansible.cfg << EOF
+``` cat >> ~/.ansible.cfg << EOF
 [defaults]
 host_key_checking = false
-EOF```
+EOF ```
 
 Inside the inventories directory, I created a new file [fw-blue1-vars.txt](https://github.com/CameronProvost/SYS480/blob/main/fw-blue1-vars.txt).
 
