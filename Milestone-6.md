@@ -21,10 +21,10 @@ Here is the updated [`480-utils.psm1`](https://github.com/CameronProvost/SYS480/
 6. I also used my new `Start-VM` and `Stop-VM` utility functions to manage the VM power state.
 
 **Screenshot of cloning blue1-fw:**  
-👉 ![Creating blue1-fw using Linked Clone](https://github.com/user-attachments/assets/8b5b8b3f-ebb3-4d3c-8d31-e7df8b82550f)
+ ![Creating blue1-fw using Linked Clone](https://github.com/user-attachments/assets/8b5b8b3f-ebb3-4d3c-8d31-e7df8b82550f)
 
 **Demo Video:**  
-👉 [Linked Clone and Utility Functions Demo](https://www.youtube.com/watch?v=N936VOsples)
+[Linked Clone and Utility Functions Demo](https://www.youtube.com/watch?v=N936VOsples)
 
 ---
 # 6.3 Ansible Ping
@@ -78,9 +78,10 @@ This file allows Ansible to know:
 
 Using this I was able to successfully preform an ansible ping. 
 
-[Demo](s)
+[Demo](https://www.youtube.com/watch?v=GqfEnYW6CeA)
 
-6.4 VyOS Configuration
+# 6.4 VyOS Configuration
+
 First, I created a snapshot of blue1-fw called Before Ansible.
 
 
@@ -182,6 +183,8 @@ ansible-playbook -i inventories/fw-blue1-vars.txt vyos-config.yaml --ask-pass
 ```
 
 After the router rebooted, I confirmed that blue1-fw picked up the static WAN IP 10.0.17.200, and I successfully SSHed back in using the new password set by the playbook.
+
+You can see this process in this [Demo](https://www.youtube.com/watch?v=a76za4VQMq4)
 
 Reflection
 This milestone involved multiple moving parts between PowerCLI and Ansible. Proper templating of the VyOS configuration using Jinja2 and automating password setting were key challenges. Installing passlib solved the password hash issue.
