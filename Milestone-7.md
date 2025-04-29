@@ -8,3 +8,5 @@
 
 * 20 GB Thin Provisioned HD
 * 2 GB Memory
+
+3. Power On the VM and create an admin account named deployer.
