@@ -87,8 +87,7 @@ First, I created a snapshot of blue1-fw called Before Ansible.
 
 After taking the snapshot, I powered on blue1-fw and manually configured its interfaces and basic settings by entering the VyOS CLI configuration mode:
 
-bash
-Copy
+```
 configure
 # Interface setup for eth0
 delete interfaces ethernet eth0 address dhcp
@@ -117,21 +116,20 @@ set system host-name fw-blue1
 commit
 save
 exit
-
+```
 This manual configuration set up blue1-fw for static networking and NAT forwarding.
 
 Next, I exported the live configuration into a template format using:
 
-bash
-Copy
+```
 cat /config/config.boot >> [config.boot.j2](https://github.com/CameronProvost/SYS480/blob/main/config.boot.j2)
+```
 
 I then SCP’d the generated config.boot.j2 file from blue1-fw to my xubuntu-wan system for editing:
 
-bash
-Copy
+```
 scp vyos@10.0.17.200:/config/config.boot ~/Documents/Github/SYS480/ansible/config.boot.j2
-
+```
 
 After editing the config.boot.j2 file in VSCode to replace static values with variables like {{ wan_ip }}, {{ lan_ip }}, and {{ password_hash }}, I reverted blue1-fw back to the Before Ansible snapshot to prepare for clean Ansible deployment.
 
@@ -148,8 +146,7 @@ Pushes the templated config.boot into VyOS.
 
 Reboots the router.
 
-yaml
-Copy
+```
 - name: vyos network config
   hosts: vyos
   gather_facts: no
@@ -176,13 +173,13 @@ Copy
     - name: Bounce and reboot router
       become: true
       ansible.builtin.shell: nohup bash -c "/usr/bin/sleep 5 && /usr/sbin/shutdown -r now" &
+```
 
 Once everything was saved, I navigated into the ansible directory and ran the playbook:
 
-bash
-Copy
+```
 ansible-playbook -i inventories/fw-blue1-vars.txt vyos-config.yaml --ask-pass
-Screenshot of successful playbook run (Optional):
+```
 
 After the router rebooted, I confirmed that blue1-fw picked up the static WAN IP 10.0.17.200, and I successfully SSHed back in using the new password set by the playbook.
 
