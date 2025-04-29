@@ -66,3 +66,16 @@ blue1-fw ansible_host=10.0.17.101 ansible_user=vyos ansible_password=vyos hostna
 [vyos:vars]
 ansible_python_interpreter=/usr/bin/python3
 ```
+
+The `fw-blue1-vars.txt` file is used by Ansible as an inventory source. It defines important connection details for blue1-fw such as the IP address, username, password, and variables like the MAC address and IP addressing settings. 
+ 
+It also includes group variables under `[vyos:vars]`, such as telling Ansible to use `/usr/bin/python3` as the Python interpreter.
+
+This file allows Ansible to know:
+- How to SSH into blue1-fw
+- What IP addresses and networking details to use during configuration
+- What template variables to substitute when building the VyOS configuration
+
+Using this I was able to successfully preform an ansible ping. 
+
+[Demo](s)
