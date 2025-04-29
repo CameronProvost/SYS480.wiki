@@ -10,3 +10,45 @@
 * 2 GB Memory
 
 3. Power On the VM and create an admin account named deployer.
+
+![deployer](https://github.com/user-attachments/assets/128d4281-00e1-4d45-87a2-217fd0015102)
+
+4. Remove the ISO from the rocky VM
+5. Change the Network Adapter to 480-WAN
+6. Now on the Rocky VM run the following command to prep the box for cloning:
+
+```
+curl -O https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh
+sudo bash rhel-sealer.sh
+```
+
+7. After running the prep script poweroff and snapshot the rocky VM and name the snapshot ```Base```.
+
+![Screenshot 2025-04-29 184221](https://github.com/user-attachments/assets/579ad822-dd61-4d3c-82c3-acfc9607ebc5)
+
+
+# 7.2 DHCP on fw-blue1 and a static (or dynamic) route on 480-fw
+
+**Creating a Static Route**
+
+1. On 480-FW we need to create a static route that moves traffic from 480-WAN to the new Blue network through blue1-fw.
+2. Go to 480-fw and use the following to create this new static route
+
+```
+configure
+set protocols static route 10.0.5.0/24 next-hop 10.0.17.200
+commit
+save
+exit
+```
+**Using an ansible playbook, create the DHCP pool on fw-blue1**
+
+1. For this piece we need to create two new files
+
+```
+SYS480/
+└── ansible/
+    ├── vyos-blue1-config.yaml
+    └── inventories/
+        └── fw-blue1-vars.yaml
+```
