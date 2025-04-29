@@ -79,3 +79,115 @@ This file allows Ansible to know:
 Using this I was able to successfully preform an ansible ping. 
 
 [Demo](s)
+
+6.4 VyOS Configuration
+First, I created a snapshot of blue1-fw called Before Ansible.
+
+
+
+After taking the snapshot, I powered on blue1-fw and manually configured its interfaces and basic settings by entering the VyOS CLI configuration mode:
+
+bash
+Copy
+configure
+# Interface setup for eth0
+delete interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth0 address 10.0.17.200/24
+
+# Interface setup for eth1
+set interfaces ethernet eth1 address 10.0.5.2/24
+
+# Gateway and DNS setup
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.4
+
+# DNS forwarding setup
+set service dns forwarding listen-address 10.0.5.2
+set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding system
+
+# NAT forwarding setup
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+
+# Setting system hostname
+set system host-name fw-blue1
+
+commit
+save
+exit
+
+This manual configuration set up blue1-fw for static networking and NAT forwarding.
+
+Next, I exported the live configuration into a template format using:
+
+bash
+Copy
+cat /config/config.boot >> [config.boot.j2](https://github.com/CameronProvost/SYS480/blob/main/config.boot.j2)
+
+I then SCP’d the generated config.boot.j2 file from blue1-fw to my xubuntu-wan system for editing:
+
+bash
+Copy
+scp vyos@10.0.17.200:/config/config.boot ~/Documents/Github/SYS480/ansible/config.boot.j2
+
+
+After editing the config.boot.j2 file in VSCode to replace static values with variables like {{ wan_ip }}, {{ lan_ip }}, and {{ password_hash }}, I reverted blue1-fw back to the Before Ansible snapshot to prepare for clean Ansible deployment.
+
+
+After setting the config template, I created the main Ansible Playbook [vyos-config.yaml](https://github.com/CameronProvost/SYS480/blob/main/vyos-config.yaml).
+
+Theplaybook does the following:
+
+Prompts the user to enter a new VyOS password.
+
+Creates a password hash using Ansible.
+
+Pushes the templated config.boot into VyOS.
+
+Reboots the router.
+
+yaml
+Copy
+- name: vyos network config
+  hosts: vyos
+  gather_facts: no
+
+  vars_prompt:
+    - name: password
+      prompt: Please enter your new vyos password
+      private: true
+
+  tasks:
+    - name: Set the password hash fact
+      ansible.builtin.set_fact:
+        password_hash: "{{ password | password_hash('sha512') }}"
+    
+    - name: Load vyos config from template
+      become: yes
+      ansible.builtin.template:
+        src: config.boot.j2
+        dest: /config/config.boot
+        mode: "0755"
+        owner: root
+        group: vyattacfg
+
+    - name: Bounce and reboot router
+      become: true
+      ansible.builtin.shell: nohup bash -c "/usr/bin/sleep 5 && /usr/sbin/shutdown -r now" &
+
+Once everything was saved, I navigated into the ansible directory and ran the playbook:
+
+bash
+Copy
+ansible-playbook -i inventories/fw-blue1-vars.txt vyos-config.yaml --ask-pass
+Screenshot of successful playbook run (Optional):
+
+After the router rebooted, I confirmed that blue1-fw picked up the static WAN IP 10.0.17.200, and I successfully SSHed back in using the new password set by the playbook.
+
+Reflection
+This milestone involved multiple moving parts between PowerCLI and Ansible. Proper templating of the VyOS configuration using Jinja2 and automating password setting were key challenges. Installing passlib solved the password hash issue.
+Monitoring blue1-fw’s IP address before and after Ansible runs using my Get-IP function helped verify the automation worked correctly.
+
+This milestone helped me develop practical experience in network automation and template-driven configuration deployment.
