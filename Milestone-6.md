@@ -7,10 +7,10 @@ Here is the updated [`480-utils.psm1`](https://github.com/CameronProvost/SYS480/
 3. I tested both functions through PowerShell by importing my updated 480-utils module and running the functions.
 
 **Demo Video:**  
-👉 [Get-IP and New-Network Demo](https://www.youtube.com/watch?v=N936VOsples)
+[Get-IP and New-Network Demo](https://www.youtube.com/watch?v=N936VOsples)
 
-**Screenshot of testing the new functions:**  
-👉 ![Get-IP and New-Network Functions Output](https://github.com/user-attachments/assets/dd18e603-59ba-4244-97e8-8dca6ea6032b)
+  
+![Get-IP and New-Network Functions Output](https://github.com/user-attachments/assets/dd18e603-59ba-4244-97e8-8dca6ea6032b)
 
 ---
 
