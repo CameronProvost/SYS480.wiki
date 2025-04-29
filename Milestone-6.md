@@ -78,7 +78,7 @@ This file allows Ansible to know:
 
 Using this I was able to successfully preform an ansible ping. 
 
-[Demo](https://www.youtube.com/watch?v=GqfEnYW6CeA)
+[Ansible Ping Demo](https://www.youtube.com/watch?v=GqfEnYW6CeA)
 
 # 6.4 VyOS Configuration
 
