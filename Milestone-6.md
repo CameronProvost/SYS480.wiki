@@ -27,17 +27,19 @@ Here is the updated [`480-utils.psm1`](https://github.com/CameronProvost/SYS480/
 👉 [Linked Clone and Utility Functions Demo](https://www.youtube.com/watch?v=N936VOsples)
 
 ---
-
 # 6.3 Ansible Ping
 
-7. On my xubuntu-wan machine, inside my GitHub repo, I created two new directories:
-    - `ansible`
-    - `inventories`
+Within my xubuntu-wan VM, I installed Ansible.
 
-**Screenshot showing the new directory structure:**  
-👉 ![Ansible and Inventories Folders](https://github.com/user-attachments/assets/2ce1c72c-8d84-4359-ab66-b82f5ddcde3e)
+First, I made two new directories inside my Github repo:
 
-8. I installed Ansible and its dependencies with the following commands:
+- `ansible`
+- `inventories`
+
+ 
+![Ansible and Inventories Folders](https://github.com/user-attachments/assets/2ce1c72c-8d84-4359-ab66-b82f5ddcde3e)
+
+Then, I ran the following commands to install Ansible dependencies:
 
 ```bash
 sudo apt install sshpass python3-paramiko git
@@ -45,3 +47,23 @@ sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
 sudo apt install ansible
 ansible --version
+
+After installation, I disabled host key checking for easier Ansible connections by running:
+
+bash
+Copy
+cat >> ~/.ansible.cfg << EOF
+[defaults]
+host_key_checking = false
+EOF
+Inside the inventories directory, I created a new file [fw-blue1-vars.txt](https://github.com/CameronProvost/SYS480/blob/main/fw-blue1-vars.txt).
+
+Here’s an example of the contents of the file:
+
+ini
+Copy
+[vyos]
+blue1-fw ansible_host=10.0.17.101 ansible_user=vyos ansible_password=vyos hostname=fw-blue1 mac=00:50:56:aa:bb:cc wan_ip=10.0.17.200 lan_ip=10.0.5.2 lan=10.0.5.2/24 nameserver=10.0.17.4 gateway=10.0.17.2
+
+[vyos:vars]
+ansible_python_interpreter=/usr/bin/python3
