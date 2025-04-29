@@ -20,7 +20,7 @@ Here is the updated [`480-utils.psm1`](https://github.com/CameronProvost/SYS480/
 5. After cloning, I used my newly added `Set-Network` function to assign the correct networks to blue1-fw’s interfaces.
 6. I also used my new `Start-VM` and `Stop-VM` utility functions to manage the VM power state.
 
-**Screenshot of cloning blue1-fw:**  
+ 
  ![Creating blue1-fw using Linked Clone](https://github.com/user-attachments/assets/8b5b8b3f-ebb3-4d3c-8d31-e7df8b82550f)
 
 **Demo Video:**  
