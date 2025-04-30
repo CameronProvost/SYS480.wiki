@@ -100,8 +100,7 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
  ```rocky/inventories/hosts.yaml``` 
 
 
-![rocky hosts fixed](https://github.com/user-attachments/assets/d7ae8692-541d-446a-9600-641676189aa2)
-
+![hosts 3](https://github.com/user-attachments/assets/f24709ba-cadc-4252-b4b4-0d5aaaa32bd9)
 
 
 ```rocky/templates/static-ip.j2```
