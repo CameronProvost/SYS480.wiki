@@ -116,3 +116,18 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 ![rocky post completed](https://github.com/user-attachments/assets/4589a35b-6696-49e6-92c7-8e8932b1c218)
 
 Demo
+
+# 7.4  Post Provisioning Ubuntu 1-2 with Ansible
+
+1. First we need to create 2 new ubuntu VMs with the following 
+
+```
+New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu1 -DatastoreName datastore1-super25 -NetworkName Blue1-LAN
+New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreName datastore1-super25 -NetworkName Blue1-LAN
+```
+
+![ubuntu](https://github.com/user-attachments/assets/0bf635b1-bafa-4124-bc81-15165af10560)
+
+2. They will have DHCP ip addresses 
+
+![ubuntu ip](https://github.com/user-attachments/assets/d8c3e8b2-ca46-43fc-ae1b-78bcc825aeef)
