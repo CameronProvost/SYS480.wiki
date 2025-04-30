@@ -25,3 +25,43 @@
 6. Here is a [Demo](https://www.youtube.com/watch?v=4_wx2gTWf7s) of this function being run. 
 
 # 9.2 ADDS Deployment over Ansible
+
+1. Now we are going to create a new playbook for Active Directory Domain Services install on dc-blue1
+
+2. We create the following:
+
+windows.yaml
+
+
+windows-adds,yaml
+
+Once created we can run the playbook that will do the following:
+
+* Set the local administrator password
+* Rename the host 
+* Install the ADDS role
+ * Create the domain 
+* Build the OU structure
+
+Run the Playbook with ```ansible-playbook -i windows.yaml windows-adds.yaml --ask-pass```
+
+You should see an output like this:
+
+![windows playbook running](https://github.com/user-attachments/assets/de827c97-c7b6-43eb-8c65-2e3693084e30)
+
+ssh into the DC and verify with:
+
+```
+hostname
+whoami
+Get-ADGroupMember -Identity "Domain Admins"
+Get-ADOrganizationalUnit -LDAPFilter '(name=*)' -SearchBase 'OU=blue1,DC=blue,DC=local' | Format-Table Name
+```
+
+![powershell verify 1](https://github.com/user-attachments/assets/86eae189-9e71-4542-a8cb-3bc055ead0b2)
+
+![powershell verify 2](https://github.com/user-attachments/assets/911c5153-cd3f-4036-bd2e-f874baf901d2)
+
+You can see this process in this Demo.
+
+# Reflection
