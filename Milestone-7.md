@@ -151,3 +151,11 @@ New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreNam
 ![ubuntu playbook ](https://github.com/user-attachments/assets/50075c13-da69-49e1-a7dd-9590b0375e9c)
 
 ![ubuntu changed ip](https://github.com/user-attachments/assets/07d5f846-a3e4-4ec0-810b-9add10bc70b7)
+
+# Demo Videos
+
+[7.2 Demo](https://www.youtube.com/watch?v=0rTcqD67LKo)
+
+[7.3 Demo](https://www.youtube.com/watch?v=_YNDqUD-Ul8)
+
+[7.4 Demo](https://www.youtube.com/watch?v=PkUs1BZ16sU)
