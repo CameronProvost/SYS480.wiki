@@ -111,3 +111,8 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 
 ![rocky post config fixx 2](https://github.com/user-attachments/assets/d7d390b8-6e75-4fed-88c2-2922f1069ee1)
 
+2. Now that we are setup we can run the playbook and post provision the rocky VMs 
+
+![rocky post completed](https://github.com/user-attachments/assets/4589a35b-6696-49e6-92c7-8e8932b1c218)
+
+Demo
