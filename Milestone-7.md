@@ -131,3 +131,7 @@ New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreNam
 2. They will have DHCP ip addresses 
 
 ![ubuntu ip](https://github.com/user-attachments/assets/d8c3e8b2-ca46-43fc-ae1b-78bcc825aeef)
+
+3. Now again we need to create some files 
+
+![ubuntu hosts](https://github.com/user-attachments/assets/17fec304-61f6-4926-adc6-eacc5c4c10ed)
