@@ -134,4 +134,14 @@ New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreNam
 
 3. Now again we need to create some files 
 
+```host.yaml```
+
 ![ubuntu hosts](https://github.com/user-attachments/assets/17fec304-61f6-4926-adc6-eacc5c4c10ed)
+
+```ubuntu-postconfig.yaml```
+
+![ubuntu post config](https://github.com/user-attachments/assets/02859f71-f96c-4ed5-9f9d-f446e097b210)
+
+```ubuntu-static-ip.j2```
+
+![ststaic ubuntu](https://github.com/user-attachments/assets/51ef8ebc-c6de-491d-ab88-67d0cf1ffd72)
