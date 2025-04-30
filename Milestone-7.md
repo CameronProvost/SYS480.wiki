@@ -160,6 +160,17 @@ New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreNam
 
 [7.4 Demo](https://www.youtube.com/watch?v=PkUs1BZ16sU)
 
+# Files Used
+
+[vyos-blue1-config.yaml](https://github.com/CameronProvost/SYS480/blob/main/vyos-blue1-config.yaml)
+
+[rocky-postconfig.yaml](https://github.com/CameronProvost/SYS480/blob/main/rocky-postconfig.yaml)
+
+[ubuntu-postconfig.yaml](https://github.com/CameronProvost/SYS480/blob/main/ubuntu-postconfig.yaml)
+
+[hosts.yaml](https://github.com/CameronProvost/SYS480/blob/main/hosts.yaml)
+
+
 # Reflections
 
 The first major issue I ran into was getting Ansible to work with VyOS again this time using the vyos_config module instead of replacing the whole config file. The YAML inventory structure was new to me, and I had to troubleshoot variable formatting and password authentication before the DHCP pool configuration worked correctly.
