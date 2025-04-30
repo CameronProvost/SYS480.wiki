@@ -69,3 +69,19 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 
 ![dhcp ansible success](https://github.com/user-attachments/assets/56e0a6da-60a2-4f91-a36d-c675020a654b)
 
+3. Now using ```480-utils.psm1``` we can create 3 linked clones of rockybase on the Blue1-LAN
+
+![rocky vm creation](https://github.com/user-attachments/assets/790a4b3c-6768-482d-9d41-e6d4c7f3dcfc)
+
+4. Now using Start-MyVM start the 3 rocky vms
+
+![start vm](https://github.com/user-attachments/assets/be97f087-f5f4-45ad-902b-65a0c0e3c9a5)
+
+5. Once the VMs boot up we can check to see if the got DCHP address from the BLUE1 firewall using the Get-Ip function
+
+![get ip](https://github.com/user-attachments/assets/4e9cfbe0-3dbb-4924-998d-c3c0b9b36b9b)
+
+
+# 7.3 Post Provisioning Rocky-1-3 with Ansible
+
+1. 
