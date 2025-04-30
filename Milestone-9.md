@@ -23,3 +23,5 @@
 ![deployer ssh](https://github.com/user-attachments/assets/9f3300a4-4f79-4750-b360-2e3219fed780)
 
 6. Here is a [Demo](https://www.youtube.com/watch?v=4_wx2gTWf7s) of this function being run. 
+
+# 9.2 ADDS Deployment over Ansible
