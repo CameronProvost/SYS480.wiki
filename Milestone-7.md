@@ -111,5 +111,5 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 
 ```rocky/rocky-postconfig.yaml```
 
-![rocky post config](https://github.com/user-attachments/assets/e8fb08c4-7201-4e62-b0e3-0a56f4d685f3)
+![rocky post config fixed](https://github.com/user-attachments/assets/2fd18175-e1a9-4d60-bcf9-c080433bc843)
 
