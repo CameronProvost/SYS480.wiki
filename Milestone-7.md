@@ -159,3 +159,15 @@ New-LinkedClone -BaseVMName ubuntu.22.04.1.base -NewVMName ubuntu2 -DatastoreNam
 [7.3 Demo](https://www.youtube.com/watch?v=_YNDqUD-Ul8)
 
 [7.4 Demo](https://www.youtube.com/watch?v=PkUs1BZ16sU)
+
+# Reflections
+
+The first major issue I ran into was getting Ansible to work with VyOS again this time using the vyos_config module instead of replacing the whole config file. The YAML inventory structure was new to me, and I had to troubleshoot variable formatting and password authentication before the DHCP pool configuration worked correctly.
+
+Another unexpected challenge came during the post-provisioning of the Rocky Linux VMs. I used the wrong network interface name. This broke my initial playbook and required me to SSH into the VMs to confirm the actual interface name. Once I updated my Ansible inventory with the right values, everything worked as expected.
+
+I also encountered issues when rerunning my playbooks. Once the static IPs were assigned, the VMs no longer matched the DHCP addresses from the inventory file, which caused playbooks to fail. I fixed this by updating the host IPs manually in hosts.yaml.
+
+On the Ubuntu side, I ran into another issue OpenSSH wasn't running, and the service failed to start because the /etc/ssh directory and key files were missing. I had to regenerate the host keys using ssh-keygen and restart the SSH service. Once that was fixed, the Ubuntu playbook ran successfully using Netplan templating.
+
+Through all of this, I learned how important it is to verify network interfaces, SSH availability an IP leases—before automating. This milestone required a lot of troubleshooting but i learned a lot about using Ansible for both VyOS and Linux systems.
