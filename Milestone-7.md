@@ -105,10 +105,9 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 
 ```rocky/templates/static-ip.j2```
 
-
 ![rocky static-ipj2](https://github.com/user-attachments/assets/2ee53ff3-b49c-4880-b6f3-a2c7d5da8672)
 
 ```rocky/rocky-postconfig.yaml```
 
-![rocky post config fixed](https://github.com/user-attachments/assets/2fd18175-e1a9-4d60-bcf9-c080433bc843)
+![rocky post config fixx 2](https://github.com/user-attachments/assets/d7d390b8-6e75-4fed-88c2-2922f1069ee1)
 
