@@ -32,8 +32,7 @@
 
 windows.yaml
 
-
-windows-adds,yaml
+[window-adds.yaml](https://github.com/CameronProvost/SYS480/blob/main/windows-adds.yaml)
 
 Once created we can run the playbook that will do the following:
 
