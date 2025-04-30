@@ -67,3 +67,4 @@ You can see this process in this [Demo](https://www.youtube.com/watch?v=GpWYKNCX
 
 This milestone pushed me to apply both PowerCLI and Ansible automation in a Windows Server environment. The biggest technical issue came during the development and testing of the SetWindowsIP function. Although the script reported DNS errors during execution, I verified manually that the DNS values were correctly applied. Setting up the playbook to install ADDS, configure a new forest, and build out an organizational unit (OU) structure on a Windows Server Core machine took a lot research and troubleshooting. I had to work through some WinRM connectivity and module deprecation warnings, which helped me better understand how Ansible interacts with Windows over SSH or WinRM.
 
+Walkthrough [Demo](https://www.youtube.com/watch?v=Ivs7vr_OtIQ)
