@@ -91,3 +91,25 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 * ```rocky/rocky-postconfig.yaml```
 
 * ```rocky/templates/static-ip.j2```
+
+![rocky file stucture 1](https://github.com/user-attachments/assets/fc397261-1746-4e2e-aba8-5fad37130db3)
+![file structure rocky](https://github.com/user-attachments/assets/b25a0470-55e8-467e-babf-1262caa0073d)
+
+
+
+ ```rocky/inventories/hosts.yaml``` 
+
+
+![rocky hosts fixed](https://github.com/user-attachments/assets/d7ae8692-541d-446a-9600-641676189aa2)
+
+
+
+```rocky/templates/static-ip.j2```
+
+
+![rocky static-ipj2](https://github.com/user-attachments/assets/2ee53ff3-b49c-4880-b6f3-a2c7d5da8672)
+
+```rocky/rocky-postconfig.yaml```
+
+![rocky post config](https://github.com/user-attachments/assets/e8fb08c4-7201-4e62-b0e3-0a56f4d685f3)
+
