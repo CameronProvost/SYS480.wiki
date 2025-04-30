@@ -203,3 +203,5 @@ This milestone helped me develop practical experience in network automation and 
 [6.3](https://www.youtube.com/watch?v=GqfEnYW6CeA)
 
 [6.4](https://www.youtube.com/watch?v=a76za4VQMq4)
+
+[6.7](https://www.youtube.com/watch?v=Y_rvu03T5FA)
