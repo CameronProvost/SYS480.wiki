@@ -62,6 +62,6 @@ Get-ADOrganizationalUnit -LDAPFilter '(name=*)' -SearchBase 'OU=blue1,DC=blue,DC
 
 ![powershell verify 2](https://github.com/user-attachments/assets/911c5153-cd3f-4036-bd2e-f874baf901d2)
 
-You can see this process in this Demo.
+You can see this process in this [Demo](https://www.youtube.com/watch?v=GpWYKNCXjh4).
 
 # Reflection
