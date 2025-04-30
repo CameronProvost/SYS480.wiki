@@ -30,7 +30,7 @@
 
 2. We create the following:
 
-windows.yaml
+[windows.yaml](https://github.com/CameronProvost/SYS480/blob/main/windows.yaml)
 
 [window-adds.yaml](https://github.com/CameronProvost/SYS480/blob/main/windows-adds.yaml)
 
