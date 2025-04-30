@@ -84,4 +84,10 @@ ansible-playbook -i inventories/fw-blue1-vars.yaml vyos-blue1-config.yaml
 
 # 7.3 Post Provisioning Rocky-1-3 with Ansible
 
-1. 
+1. First we are going to create some new files 
+
+* ```rocky/inventories/hosts.yaml```
+
+* ```rocky/rocky-postconfig.yaml```
+
+* ```rocky/templates/static-ip.j2```
